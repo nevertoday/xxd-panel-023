@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 023｜Eastern Window View: frames the subject of a photo in one traditional Chinese window chosen to suit it — round, moon-gate, fan, hexagonal or lattice — with the subject, branch shadows or light spots appearing through or spilling past the frame, set slightly off-centre with one main pool of light, on a very pale, low-saturation background taken from the photo (misty blue, apricot, grey-green or warm beige), with coloured light from the photo's liveliest hues, fine airbrush grain and diffused blur, like sunlight through a lattice onto a pale wall, plus a very short title and a few small words along the window's edge. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-023 or asks for Chinese window-frame illustration, soft airbrush light-and-shadow art or Eastern poetic framed views from a photo.",
-  "short_description": "东方窗景：把照片放进一扇按主体挑选的中式窗，浅色墙上落着柔和的有色光影",
+  "short_description": "花窗叠枝影·漫射柔焦·园林影壁：把照片放进一扇按主体挑选的中式窗，浅色墙上落着柔和的有色光影",
   "zh-CN": {
-    "name": "东方窗景",
+    "name": "花窗叠枝影·漫射柔焦·园林影壁",
+    "old_name": "东方窗景",
+    "open": "浅墙浮着细色粉，干爽又松软。墙上开了扇中式花窗，里头柔焦透出景，窗外斜落着枝影。",
+    "points": [
+      {
+        "title": "车窗改成了园林圆窗",
+        "text": "湖边举手那张，黑车窗换成了右边带棂格的圆窗，白花从窗框上探到外面的墙。车厢就这么成了园墙，你像站在墙外，隔着窗望见她。",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "高楼收进一扇窗",
+        "text": "红枫枝搭在八角窗边。原图里东京塔和密楼占了大半张，到这儿全收进了窗里。右边那片浅墙空着，只落了些树影、细字和一枚红印。眼睛先被窗里的塔叫住，再慢慢散到墙上，密匝匝的城市就静了下来。",
+        "sample": "sample-02.jpg"
+      }
+    ],
+    "trick": "花窗怎么画才不像硬贴的相框？让枝影跨过窗沿落到浅墙上，窗格别画硬边。再罩上喷绘颗粒和柔焦，三层共用一道柔光就融了。",
+    "trick_prompt": "素净浅色墙配偏置中式花窗，窗格无硬边，窗内柔焦，虚焦枝叶跨窗框落影，全图带喷绘颗粒与极小宽字距英文。",
+    "when": "光线通透的风景和生活照：夕阳地标、湖边人像，或逆光背影。",
     "tagline": "把照片放进一扇按主体挑选的中式窗里，像阳光透过窗棂落在一面浅色墙上。",
     "look": "画面以一种中国传统窗形为框：圆窗、月洞、扇形窗、六角窗、花窗或几何棂格，按主体的形状挑最合适的一种。主体、枝影、光斑或抽象投影在窗里显现、穿过、遮挡或溢出窗外，窗形可以偏置或局部裁切，配一处主要光区和一片安静留白。背景是从照片里提取的极浅低饱和色，比如雾蓝、浅青、淡杏、柔粉、灰绿、暖米白或浅紫灰；光影取照片里最有生命力的颜色并稍稍提亮。质感是细腻的喷绘颗粒、色粉和空气感柔焦，窗格略清晰但仍柔和。文字是一个极短标题加少量地点词或短句，沿窗框边缘、弧线或光影留白排布。",
     "traits": [
