@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 023｜Eastern Window View: frames the subject of a photo in one traditional Chinese window chosen to suit it — round, moon-gate, fan, hexagonal or lattice — with the subject, branch shadows or light spots appearing through or spilling past the frame, set slightly off-centre with one main pool of light, on a very pale, low-saturation background taken from the photo (misty blue, apricot, grey-green or warm beige), with coloured light from the photo's liveliest hues, fine airbrush grain and diffused blur, like sunlight through a lattice onto a pale wall, plus a very short title and a few small words along the window's edge. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-023 or asks for Chinese window-frame illustration, soft airbrush light-and-shadow art or Eastern poetic framed views from a photo.",
+  "skill_description": "XXD Panel 023｜Shadowed Lattice · Diffused Soft Focus · Garden Screen Wall: frames the subject of a photo in one traditional Chinese window chosen to suit it — round, moon-gate, fan, hexagonal or lattice — with the subject, branch shadows or light spots appearing through or spilling past the frame, set slightly off-centre with one main pool of light, on a very pale, low-saturation background taken from the photo (misty blue, apricot, grey-green or warm beige), with coloured light from the photo's liveliest hues, fine airbrush grain and diffused blur, like sunlight through a lattice onto a pale wall, plus a very short title and a few small words along the window's edge. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-023 or asks for Chinese window-frame illustration, soft airbrush light-and-shadow art or Eastern poetic framed views from a photo.",
   "short_description": "花窗叠枝影·漫射柔焦·园林影壁：把照片放进一扇按主体挑选的中式窗，浅色墙上落着柔和的有色光影",
   "zh-CN": {
     "name": "花窗叠枝影·漫射柔焦·园林影壁",
@@ -41,7 +41,24 @@
     ]
   },
   "en": {
-    "name": "Eastern Window View",
+    "name": "Shadowed Lattice · Diffused Soft Focus · Garden Screen Wall",
+    "old_name": "Eastern Window View",
+    "open": "Fine pastel dust floats over a pale wall, dry and soft. A Chinese lattice window is set into the wall, showing the scene inside in diffused soft focus while branch shadows fall diagonally outside.",
+    "points": [
+      {
+        "title": "From car window to round garden window",
+        "text": "In the photo of the person raising an arm by the lake, the black car window gives way to a round window with latticework on its right side. White blossoms reach out from the frame onto the outer wall. Just like that, the car interior turns into a garden wall, and you feel as if you are standing outside, looking in at them through the window.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "High-rises tucked into one window",
+        "text": "In the Tokyo Tower shot, a branch of red maple rests along the edge of an octagonal window. In the original photo, the tower and tightly packed skyscrapers fill most of the frame, yet here they all sit tucked inside the window. The pale wall on the right stays open, marked only by faint tree shadows, fine lettering and a single red seal. Your eye is caught by the tower first, then slowly drifts out across the wall, and the crowded city settles into quiet.",
+        "sample": "sample-02.jpg"
+      }
+    ],
+    "trick": "How do you stop a lattice window from looking like a stuck-on photo frame? Let branch shadows cross the edge onto the pale wall, and keep the window lattice free of hard edges. Finish the whole image with airbrush grain and diffused soft focus, so all three layers share one soft light and blend together.",
+    "trick_prompt": "Plain pale wall with an off-centre Chinese decorative window, window lattice with no hard edges, diffused soft focus inside the window, out-of-focus branches and leaves casting shadows across the window frame, airbrush grain across the whole image and extremely small, wide-spaced English text.",
+    "when": "Landscapes and everyday photos with clear light: landmarks at sunset, lakeside portraits or backlit figures facing away.",
     "tagline": "Frames your photo in a Chinese window chosen to suit it, like sunlight falling through a lattice onto a pale wall.",
     "look": "The picture is framed by one traditional Chinese window shape, chosen to fit the subject: a round window, moon gate, fan, hexagon, ornamental opening or geometric lattice. The subject, shadows of branches, spots of light or soft projections appear in it, pass through, overlap it or spill outside, with the window slightly off-centre or partly cropped, one main area of light and one quiet empty area. The background is a very pale, low-saturation colour taken from the photo, such as misty blue, pale teal, apricot, soft pink, grey-green, warm beige or pale violet-grey, and the coloured light comes from the photo's liveliest hues, gently brightened. The texture is fine airbrush grain, pastel and airy soft focus, with the lattice a little sharper but still soft. Text is a very short title with a few place words or a short phrase along the frame, its curve or the open light.",
     "traits": [
@@ -63,15 +80,32 @@
     ]
   },
   "ja": {
-    "name": "東洋の窓景",
-    "tagline": "写真を、主役に合わせて選んだ中国式の窓に収め、格子越しの日差しが淡い壁に落ちたような一枚にします。",
+    "name": "飾り窓に重なる枝影・拡散光のソフトフォーカス・庭園の壁",
+    "old_name": "東洋の窓景",
+    "open": "淡い色の壁に細かなパステルの粉が浮かび、さらりと乾いた、ふんわり柔らかい質感です。壁には中国の飾り窓が1つ開いていて、奥の景色がソフトフォーカスで透け、窓のまわりには枝の影が斜めに落ちています。",
+    "points": [
+      {
+        "title": "車の窓を庭園の円窓に",
+        "text": "湖のほとりで手を高く上げる1枚では、黒い車の窓が、右側に格子のある円窓に変わっています。白い花は窓枠から外の壁へはみ出しています。車内がそのまま庭園の壁になり、こちらは壁の外に立って、窓越しにその人を見ているようです。",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "高層ビルを1つの窓に",
+        "text": "東京タワーの1枚では、八角窓の端に赤いモミジの枝がかかっています。元の写真では東京タワーとびっしり並ぶビルが画面の大半を占めていましたが、ここでは丸ごと窓の中に収まりました。右側の淡い色の壁は広く空けてあり、木の影と細かな文字、赤い印が1つあるだけです。まず窓の中のタワーに目を引かれ、そこからゆっくり壁へと視線が広がっていくと、ぎっしり詰まった街が静かに落ち着いて見えます。",
+        "sample": "sample-02.jpg"
+      }
+    ],
+    "trick": "飾り窓を、ただ貼り付けた額縁に見せないコツはなんでしょうか。枝の影が窓枠をまたいで淡い色の壁に落ちるようにして、窓格子に硬い縁をつけないことです。そこにエアブラシの粒子とソフトフォーカスを重ねると、3つの層が同じ柔らかな拡散光に包まれて自然になじみます。",
+    "trick_prompt": "シンプルな淡い色の壁に、中央から少しずらして配置した中国の飾り窓。硬い縁のない窓格子、窓の中はソフトフォーカス、ぼけた枝葉が窓枠をまたいで影を落とす。画面全体にエアブラシの粒子と、極小サイズで字間の広い英字。",
+    "when": "光が透き通る風景写真や日常の写真。夕暮れのランドマーク、湖のほとりの人物写真、逆光の後ろ姿などに。",
+    "tagline": "被写体に合わせて選んだ中国の飾り窓に写真を収め、窓格子越しの日差しが淡い色の壁に落ちたような1枚にします。",
     "look": "画面は中国の伝統的な窓の形を一つ枠にします。丸窓、月洞門、扇形の窓、六角窓、透かし窓、幾何学の格子から、主役の形にいちばん合うものを選びます。主役、枝の影、光の斑点、抽象的な投影が窓の中に現れ、通り抜け、重なり、外へあふれ出します。窓は少し片寄せたり一部を切ったりし、主な光の場所を一つと静かな余白を一つつくります。背景は写真から取ったごく淡い低彩度の色で、霧のブルー、淡い青緑、淡いあんず色、やわらかなピンク、グレーグリーン、温かいベージュ、淡い紫灰などです。光と影には写真でいちばん生き生きした色を少し明るくして使います。質感は細かなエアブラシの粒子、パステル、空気を含んだソフトフォーカスで、格子はやや鮮明でもやわらかさを保ちます。文字はごく短いタイトルと少しの地名や短い言葉で、窓枠の縁や弧、光の余白に沿わせます。",
     "traits": [
-      "写真に合わせた窓",
-      "淡い背景",
+      "写真ごとに選ぶ飾り窓",
+      "淡い色の背景",
       "色のある光と影",
       "エアブラシの粒子",
-      "東洋の余白"
+      "東洋的な余白"
     ],
     "good": [
       "枝葉や花：竹、梅の枝、蘭の鉢、窓の外の木の影",
@@ -85,13 +119,30 @@
     ]
   },
   "ko": {
-    "name": "동양의 창밖 풍경",
-    "tagline": "사진을 주인공에 맞춰 고른 중국식 창 안에 담아, 창살 사이로 든 햇빛이 연한 벽에 떨어진 듯한 장면으로 만듭니다.",
+    "name": "가지 그림자 장식창 · 소프트 포커스 · 정원 담장",
+    "old_name": "동양의 창밖 풍경",
+    "open": "연한 색 벽 위에 고운 파스텔 가루가 보송하고 부드럽게 얹혀 있어요. 벽에 낸 중국 전통 장식창 안으로는 소프트 포커스로 풍경이 비치고, 창 바깥쪽 벽에는 나뭇가지 그림자가 비스듬히 드리워져 있어요.",
+    "points": [
+      {
+        "title": "정원 원형 창이 된 차창",
+        "text": "호숫가에서 손을 든 사진에서는 검은 차창이 창 안쪽 오른쪽에 창살이 있는 원형 창으로 바뀌었어요. 흰 꽃이 창틀을 넘어 바깥쪽 벽으로 뻗어 나와요. 차창 둘레가 그대로 정원 담장이 되면서, 담장 밖에 서서 창 너머로 그 사람을 바라보는 느낌이 들어요.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "창 하나에 담은 고층 빌딩",
+        "text": "붉은 단풍가지가 팔각 창가에 걸쳐 있는 그림이에요. 원본 사진에서는 도쿄타워와 빼곡한 빌딩이 화면 대부분을 차지했는데, 이 그림에서는 전부 창 안으로 들어왔어요. 오른쪽의 연한 색 벽은 비워 두고 나무 그림자와 가는 글자, 붉은 도장 하나만 남겼어요. 시선이 먼저 창 안의 타워에 멈췄다가 벽으로 천천히 옮겨 가면서, 빽빽하던 도시가 고요해져요.",
+        "sample": "sample-02.jpg"
+      }
+    ],
+    "trick": "장식창을 그릴 때 억지로 붙인 액자처럼 보이지 않게 하려면 어떻게 해야 할까요? 나뭇가지 그림자가 창 가장자리를 넘어 연한 색 벽까지 떨어지게 하고, 창살의 경계를 딱딱하게 그리지 마세요. 여기에 에어브러시 입자와 소프트 포커스를 얹으면 세 층이 같은 부드러운 확산광을 함께 받으면서 자연스럽게 어우러져요.",
+    "trick_prompt": "단정한 연한 색 벽과 한쪽으로 치우친 중국 전통 장식창, 딱딱한 경계 없는 창살, 창 안쪽 소프트 포커스, 초점 나간 나뭇가지와 잎이 창틀을 넘어 그림자를 드리움, 화면 전체에 에어브러시 입자와 아주 작고 자간이 넓은 영문 배치.",
+    "when": "빛이 맑은 풍경과 일상 사진: 노을 진 명소, 호숫가 인물 사진, 역광 뒷모습.",
+    "tagline": "피사체에 맞춰 고른 중국 전통 장식창 안에 사진을 담아, 창살 사이로 든 햇빛이 연한 색 벽에 내려앉은 듯 표현합니다.",
     "look": "화면은 중국 전통 창 모양 하나를 틀로 씁니다. 둥근 창, 월동문, 부채꼴 창, 육각 창, 꽃살창, 기하학 창살 중 주인공의 형태에 가장 맞는 것을 고릅니다. 주인공, 가지 그림자, 빛 조각, 추상적인 투영이 창 안에 나타나고, 지나가고, 겹치고, 창 밖으로 넘쳐 나옵니다. 창은 조금 치우치거나 일부가 잘리며, 주된 빛 영역 하나와 조용한 여백 하나를 둡니다. 배경은 사진에서 뽑은 아주 연하고 채도 낮은 색으로 안개 파랑, 연한 청록, 연한 살구색, 부드러운 분홍, 회녹색, 따뜻한 베이지, 연한 보랏빛 회색 같은 색입니다. 빛과 그림자에는 사진에서 가장 생기 있는 색을 살짝 밝혀 씁니다. 질감은 고운 에어브러시 입자, 파스텔, 공기감 있는 소프트 포커스이며, 창살은 조금 더 또렷해도 부드러움을 유지합니다. 글자는 아주 짧은 제목과 약간의 장소어나 짧은 문장으로, 창틀 가장자리, 호, 빛의 여백을 따라 놓입니다.",
     "traits": [
-      "사진에 맞춘 창",
-      "연한 배경",
-      "색이 있는 빛과 그림자",
+      "사진에 맞춘 장식창",
+      "연한 색 배경",
+      "색을 띤 빛과 그림자",
       "에어브러시 입자",
       "동양적 여백"
     ],
@@ -107,15 +158,32 @@
     ]
   },
   "ar": {
-    "name": "مشهد النافذة الشرقية",
-    "tagline": "يضع صورتك في نافذة صينية تُختار لتناسبها، كأن ضوء الشمس يسقط عبر المشربية على جدار فاتح.",
+    "name": "نافذة مزخرفة وظلال أغصان · تركيز ناعم منتشر · جدار حديقة",
+    "old_name": "مشهد النافذة الشرقية",
+    "open": "تستقرّ على الجدار الفاتح ذرّات دقيقة من ألوان الباستيل، بملمس جاف وخفيف. وفيه نافذة صينية مزخرفة، يظهر المشهد داخلها بتركيز ناعم، وتسقط خارجها ظلال أغصان مائلة.",
+    "points": [
+      {
+        "title": "نافذة السيارة صارت نافذة حديقة دائرية",
+        "text": "في صورة الشخص الذي يرفع يده قرب البحيرة، حلّت نافذة دائرية ذات مشبّك على جانبها الأيمن محل نافذة السيارة السوداء. وتمتدّ أزهار بيضاء من إطار النافذة إلى الجدار خارجها. هكذا تحولت مقصورة السيارة إلى جدار حديقة، فكأنك تقف خارجه وترى الشخص عبر النافذة.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "الأبراج داخل نافذة واحدة",
+        "text": "في صورة برج طوكيو، يستند غصن قيقب أحمر إلى حافة نافذة مثمّنة. في الأصل، شغل البرج والمباني الكثيفة معظم المساحة، وهنا تجمّع الكل داخل النافذة. الجدار الفاتح على اليمين بقي فارغاً، ولا تظهر عليه سوى ظلال شجر خفيفة وكتابة بخط رفيع وختم أحمر واحد. تتوقف العين أولاً عند البرج داخل النافذة، ثم تنتقل ببطء إلى الجدار، فيهدأ ازدحام المدينة.",
+        "sample": "sample-02.jpg"
+      }
+    ],
+    "trick": "كيف ترسم نافذة مزخرفة من دون أن تبدو كإطار صورة ملصق بجمود؟ دع ظلال الأغصان تعبر حافة النافذة إلى الجدار الفاتح، واترك مشبّك النافذة بلا حواف حادة. ثم غطِّ الصورة كلها بحبيبات رش لوني وتركيز ناعم؛ هكذا تتشارك الطبقات الثلاث ضوءاً ناعماً واحداً وتندمج.",
+    "trick_prompt": "جدار فاتح بسيط مع نافذة صينية مزخرفة مُزاحة عن المنتصف، مشبّك نافذة بلا حواف حادة، تركيز ناعم داخل النافذة، أغصان وأوراق شجر خارج التركيز تلقي ظلالها عبر إطار النافذة، حبيبات رش لوني تغطي الصورة كلها مع نص إنجليزي بحجم بالغ الصغر وتباعد واسع بين الحروف.",
+    "when": "صور المناظر الطبيعية والحياة اليومية ذات الضوء الصافي: معالم وقت الغروب، أو صور شخصية عند البحيرة، أو لقطات من الخلف ضد الضوء.",
+    "tagline": "يضع صورتك في نافذة صينية تُختار بحسب الموضوع، كأن ضوء الشمس يسقط عبر مشبّكها على جدار فاتح.",
     "look": "تُؤطَّر الصورة بشكل واحد من النوافذ الصينية التقليدية يُختار ليلائم العنصر: نافذة مستديرة أو بوابة القمر أو نافذة مروحية أو سداسية أو فتحة مزخرفة أو شبكة هندسية. يظهر فيها العنصر أو ظلال الأغصان أو بقع الضوء أو إسقاطات ناعمة، فتعبرها أو تتداخل معها أو تفيض خارجها، والنافذة منزاحة قليلاً أو مقصوصة جزئياً، مع منطقة ضوء رئيسية واحدة ومساحة فارغة هادئة. الخلفية لون فاتح جداً قليل التشبع مأخوذ من الصورة، كالأزرق الضبابي أو الفيروزي الباهت أو المشمشي أو الوردي الناعم أو الرمادي المخضر أو البيج الدافئ أو الرمادي البنفسجي الفاتح، ويأتي الضوء الملوّن من أكثر ألوان الصورة حيوية بعد تفتيحه قليلاً. الملمس حبيبات بخّاخ دقيقة وباستيل وتركيز ناعم مشبع بالهواء، والشبكة أوضح قليلاً لكنها تبقى ناعمة. النص عنوان قصير جداً مع كلمات مكان قليلة أو عبارة قصيرة على حافة الإطار أو قوسه أو في الضوء المفتوح.",
     "traits": [
-      "نافذة تُختار لكل صورة",
+      "نافذة تُختار بحسب الصورة",
       "خلفية فاتحة",
-      "ضوء وظل ملوّنان",
-      "حبيبات البخّاخ",
-      "فراغ شرقي"
+      "أضواء وظلال ملونة",
+      "حبيبات رش لوني",
+      "مساحة فارغة بطابع شرقي"
     ],
     "good": [
       "أغصان وزهور: خيزران، غصن برقوق، أصيص أوركيد، ظلال شجر خلف نافذة",

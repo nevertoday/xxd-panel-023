@@ -1,7 +1,7 @@
 interface:
   display_name: "/xxd-panel-023"
   short_description: "花窗叠枝影·漫射柔焦·园林影壁：把照片放进一扇按主体挑选的中式窗，浅色墙上落着柔和的有色光影"
-  default_prompt: "Use $xxd-panel-023 to turn my photo into Eastern Window View artwork."
+  default_prompt: "Use $xxd-panel-023 to turn my photo into Shadowed Lattice artwork."
 
 policy:
   allow_implicit_invocation: true

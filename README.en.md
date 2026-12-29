@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 023｜Eastern Window View
+# XXD Panel 023｜Shadowed Lattice · Diffused Soft Focus · Garden Screen Wall
 
 **Frames your photo in a Chinese window chosen to suit it, like sunlight falling through a lattice onto a pale wall.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Fine pastel dust floats over a pale wall, dry and soft. A Chinese lattice window is set into the wall, showing the scene inside in diffused soft focus while branch shadows fall diagonally outside.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-06.png" alt="From car window to round garden window"><br><strong>From car window to round garden window</strong><br>In the photo of the person raising an arm by the lake, the black car window gives way to a round window with latticework on its right side. White blossoms reach out from the frame onto the outer wall. Just like that, the car interior turns into a garden wall, and you feel as if you are standing outside, looking in at them through the window.</td>
+    <td valign="top" width="50%"><a href="https://x.com/xiaoxiaodong01/status/2090381352025854206"><img src="./assets/examples/sample-02.jpg" alt="High-rises tucked into one window"></a><br><strong>High-rises tucked into one window</strong><br>In the Tokyo Tower shot, a branch of red maple rests along the edge of an octagonal window. In the original photo, the tower and tightly packed skyscrapers fill most of the frame, yet here they all sit tucked inside the window. The pale wall on the right stays open, marked only by faint tree shadows, fine lettering and a single red seal. Your eye is caught by the tower first, then slowly drifts out across the wall, and the crowded city settles into quiet.</td>
+  </tr>
+</table>
+
+**Steal this trick:** How do you stop a lattice window from looking like a stuck-on photo frame? Let branch shadows cross the edge onto the pale wall, and keep the window lattice free of hard edges. Finish the whole image with airbrush grain and diffused soft focus, so all three layers share one soft light and blend together.
+
+Copy this line:
+
+> Plain pale wall with an off-centre Chinese decorative window, window lattice with no hard edges, diffused soft focus inside the window, out-of-focus branches and leaves casting shadows across the window frame, airbrush grain across the whole image and extremely small, wide-spaced English text.
+
+**When to use it:** Landscapes and everyday photos with clear light: landmarks at sunset, lakeside portraits or backlit figures facing away.
+
+**Formerly:** Eastern Window View<br>**Keywords:** Window chosen per photo · Pale background · Coloured light and shadow · Airbrush grain · Eastern whitespace
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 023 prompt.
 
-- **What it looks like:** The picture is framed by one traditional Chinese window shape, chosen to fit the subject: a round window, moon gate, fan, hexagon, ornamental opening or geometric lattice. The subject, shadows of branches, spots of light or soft projections appear in it, pass through, overlap it or spill outside, with the window slightly off-centre or partly cropped, one main area of light and one quiet empty area. The background is a very pale, low-saturation colour taken from the photo, such as misty blue, pale teal, apricot, soft pink, grey-green, warm beige or pale violet-grey, and the coloured light comes from the photo's liveliest hues, gently brightened. The texture is fine airbrush grain, pastel and airy soft focus, with the lattice a little sharper but still soft. Text is a very short title with a few place words or a short phrase along the frame, its curve or the open light.
-- **Keywords:** Window chosen per photo · Pale background · Coloured light and shadow · Airbrush grain · Eastern whitespace
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
